@@ -18,7 +18,6 @@ class Telemaco < Formula
 
   def install
     bin.install "telemaco"
-    bin.install "telemaco-worker"
   end
 
   test do
