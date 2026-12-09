@@ -18,7 +18,6 @@ class TelemacoStealth < Formula
 
   def install
     bin.install "telemaco" => "telemaco-stealth"
-    bin.install "telemaco-worker" => "telemaco-worker-stealth"
   end
 
   test do
